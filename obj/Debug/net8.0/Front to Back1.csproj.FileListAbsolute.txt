@@ -1,0 +1,62 @@
+D:\Программы\C#\Code\Front to Back1\bin\Debug\net8.0\appsettings.Development.json
+D:\Программы\C#\Code\Front to Back1\bin\Debug\net8.0\appsettings.json
+D:\Программы\C#\Code\Front to Back1\bin\Debug\net8.0\Front to Back1.staticwebassets.endpoints.json
+D:\Программы\C#\Code\Front to Back1\bin\Debug\net8.0\Front to Back1.exe
+D:\Программы\C#\Code\Front to Back1\bin\Debug\net8.0\Front to Back1.deps.json
+D:\Программы\C#\Code\Front to Back1\bin\Debug\net8.0\Front to Back1.runtimeconfig.json
+D:\Программы\C#\Code\Front to Back1\bin\Debug\net8.0\Front to Back1.dll
+D:\Программы\C#\Code\Front to Back1\bin\Debug\net8.0\Front to Back1.pdb
+D:\Программы\C#\Code\Front to Back1\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\Программы\C#\Code\Front to Back1\obj\Debug\net8.0\Front to Back1.GeneratedMSBuildEditorConfig.editorconfig
+D:\Программы\C#\Code\Front to Back1\obj\Debug\net8.0\Front to Back1.AssemblyInfoInputs.cache
+D:\Программы\C#\Code\Front to Back1\obj\Debug\net8.0\Front to Back1.AssemblyInfo.cs
+D:\Программы\C#\Code\Front to Back1\obj\Debug\net8.0\Front to Back1.csproj.CoreCompileInputs.cache
+D:\Программы\C#\Code\Front to Back1\obj\Debug\net8.0\Front to Back1.MvcApplicationPartsAssemblyInfo.cache
+D:\Программы\C#\Code\Front to Back1\obj\Debug\net8.0\Front to Back1.RazorAssemblyInfo.cache
+D:\Программы\C#\Code\Front to Back1\obj\Debug\net8.0\Front to Back1.RazorAssemblyInfo.cs
+D:\Программы\C#\Code\Front to Back1\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\Программы\C#\Code\Front to Back1\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\Программы\C#\Code\Front to Back1\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\Программы\C#\Code\Front to Back1\obj\Debug\net8.0\scopedcss\bundle\Front to Back1.styles.css
+D:\Программы\C#\Code\Front to Back1\obj\Debug\net8.0\staticwebassets.build.json
+D:\Программы\C#\Code\Front to Back1\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\Программы\C#\Code\Front to Back1\obj\Debug\net8.0\staticwebassets.development.json
+D:\Программы\C#\Code\Front to Back1\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\Программы\C#\Code\Front to Back1\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\Программы\C#\Code\Front to Back1\obj\Debug\net8.0\Front to Back1.dll
+D:\Программы\C#\Code\Front to Back1\obj\Debug\net8.0\refint\Front to Back1.dll
+D:\Программы\C#\Code\Front to Back1\obj\Debug\net8.0\Front to Back1.pdb
+D:\Программы\C#\Code\Front to Back1\obj\Debug\net8.0\Front to Back1.genruntimeconfig.cache
+D:\Программы\C#\Code\Front to Back1\obj\Debug\net8.0\ref\Front to Back1.dll
+D:\Программы\C#\Code\Front to Back1\bin\Debug\net8.0\Front to Back1.staticwebassets.runtime.json
+C:\Users\nabdu\Desktop\FrontToBackFeane-master\FrontToBackFeane-master\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\nabdu\Desktop\FrontToBackFeane-master\FrontToBackFeane-master\bin\Debug\net8.0\appsettings.json
+C:\Users\nabdu\Desktop\FrontToBackFeane-master\FrontToBackFeane-master\bin\Debug\net8.0\Front to Back1.staticwebassets.runtime.json
+C:\Users\nabdu\Desktop\FrontToBackFeane-master\FrontToBackFeane-master\bin\Debug\net8.0\Front to Back1.staticwebassets.endpoints.json
+C:\Users\nabdu\Desktop\FrontToBackFeane-master\FrontToBackFeane-master\bin\Debug\net8.0\Front to Back1.exe
+C:\Users\nabdu\Desktop\FrontToBackFeane-master\FrontToBackFeane-master\bin\Debug\net8.0\Front to Back1.deps.json
+C:\Users\nabdu\Desktop\FrontToBackFeane-master\FrontToBackFeane-master\bin\Debug\net8.0\Front to Back1.runtimeconfig.json
+C:\Users\nabdu\Desktop\FrontToBackFeane-master\FrontToBackFeane-master\bin\Debug\net8.0\Front to Back1.dll
+C:\Users\nabdu\Desktop\FrontToBackFeane-master\FrontToBackFeane-master\bin\Debug\net8.0\Front to Back1.pdb
+C:\Users\nabdu\Desktop\FrontToBackFeane-master\FrontToBackFeane-master\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\nabdu\Desktop\FrontToBackFeane-master\FrontToBackFeane-master\obj\Debug\net8.0\Front to Back1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nabdu\Desktop\FrontToBackFeane-master\FrontToBackFeane-master\obj\Debug\net8.0\Front to Back1.AssemblyInfoInputs.cache
+C:\Users\nabdu\Desktop\FrontToBackFeane-master\FrontToBackFeane-master\obj\Debug\net8.0\Front to Back1.AssemblyInfo.cs
+C:\Users\nabdu\Desktop\FrontToBackFeane-master\FrontToBackFeane-master\obj\Debug\net8.0\Front to Back1.csproj.CoreCompileInputs.cache
+C:\Users\nabdu\Desktop\FrontToBackFeane-master\FrontToBackFeane-master\obj\Debug\net8.0\Front to Back1.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\nabdu\Desktop\FrontToBackFeane-master\FrontToBackFeane-master\obj\Debug\net8.0\Front to Back1.RazorAssemblyInfo.cache
+C:\Users\nabdu\Desktop\FrontToBackFeane-master\FrontToBackFeane-master\obj\Debug\net8.0\Front to Back1.RazorAssemblyInfo.cs
+C:\Users\nabdu\Desktop\FrontToBackFeane-master\FrontToBackFeane-master\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\nabdu\Desktop\FrontToBackFeane-master\FrontToBackFeane-master\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\nabdu\Desktop\FrontToBackFeane-master\FrontToBackFeane-master\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\nabdu\Desktop\FrontToBackFeane-master\FrontToBackFeane-master\obj\Debug\net8.0\scopedcss\bundle\Front to Back1.styles.css
+C:\Users\nabdu\Desktop\FrontToBackFeane-master\FrontToBackFeane-master\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\nabdu\Desktop\FrontToBackFeane-master\FrontToBackFeane-master\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\nabdu\Desktop\FrontToBackFeane-master\FrontToBackFeane-master\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\nabdu\Desktop\FrontToBackFeane-master\FrontToBackFeane-master\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\nabdu\Desktop\FrontToBackFeane-master\FrontToBackFeane-master\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\nabdu\Desktop\FrontToBackFeane-master\FrontToBackFeane-master\obj\Debug\net8.0\Front to Back1.dll
+C:\Users\nabdu\Desktop\FrontToBackFeane-master\FrontToBackFeane-master\obj\Debug\net8.0\refint\Front to Back1.dll
+C:\Users\nabdu\Desktop\FrontToBackFeane-master\FrontToBackFeane-master\obj\Debug\net8.0\Front to Back1.pdb
+C:\Users\nabdu\Desktop\FrontToBackFeane-master\FrontToBackFeane-master\obj\Debug\net8.0\Front to Back1.genruntimeconfig.cache
+C:\Users\nabdu\Desktop\FrontToBackFeane-master\FrontToBackFeane-master\obj\Debug\net8.0\ref\Front to Back1.dll
